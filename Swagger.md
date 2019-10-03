@@ -1,0 +1,1 @@
+[Swagger Quick Start](https://github.com/swagger-api/swagger-core/wiki/Swagger-2.X---Getting-started#quick-start)
